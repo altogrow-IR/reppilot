@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#0d0d0f"/>
+  <path d="M100 218h55v76h-55zm257 0h55v76h-55zM74 238h28v36H74zm336 0h28v36h-28zM155 244h202v24H155z" fill="#7cff4f"/>
+  <path d="M206 144h100v224H206z" fill="#fff" opacity=".12"/>
+  <text x="256" y="305" fill="#fff" font-family="Arial,sans-serif" font-size="126" font-weight="700" text-anchor="middle">R</text>
+</svg>
